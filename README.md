@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/adhyang194-glau/leetcode/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/adhyang194-glau/leetcode/tree/master/0844-backspace-string-compare) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0022-generate-parentheses) |
 ## Simulation
 |  |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/adhyang194-glau/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/adhyang194-glau/leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/adhyang194-glau/leetcode/tree/master/0844-backspace-string-compare) |
