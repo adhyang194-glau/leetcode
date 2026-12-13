@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/adhyang194-glau/leetcode/tree/master/0242-valid-anagram) |
 | [3467-transform-array-by-parity](https://github.com/adhyang194-glau/leetcode/tree/master/3467-transform-array-by-parity) |
 ## Counting
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0022-generate-parentheses) |
+| [0242-valid-anagram](https://github.com/adhyang194-glau/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/adhyang194-glau/leetcode/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/adhyang194-glau/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adhyang194-glau/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -78,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adhyang194-glau/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0344-reverse-string](https://github.com/adhyang194-glau/leetcode/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/adhyang194-glau/leetcode/tree/master/0844-backspace-string-compare) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/adhyang194-glau/leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
