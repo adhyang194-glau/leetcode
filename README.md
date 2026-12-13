@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adhyang194-glau/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/adhyang194-glau/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adhyang194-glau/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0503-next-greater-element-ii](https://github.com/adhyang194-glau/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/adhyang194-glau/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/adhyang194-glau/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/adhyang194-glau/leetcode/tree/master/0739-daily-temperatures) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adhyang194-glau/leetcode/tree/master/0020-valid-parentheses) |
+| [0503-next-greater-element-ii](https://github.com/adhyang194-glau/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/adhyang194-glau/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/adhyang194-glau/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/adhyang194-glau/leetcode/tree/master/0739-daily-temperatures) |
@@ -102,5 +104,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/adhyang194-glau/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/adhyang194-glau/leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
